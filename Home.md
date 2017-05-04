@@ -2,7 +2,8 @@ Welcome to the IP-Database wiki!
 
 Die IP Datenbank hat folgende Aufgaben und Features:
 - Anzeigen einer Liste von IPs
-- Sortierfunktion auf dieser Liste
+- Suchfunktion nach Name, IP und Gilde
+- Sortierfunktionen
 - Die IP von aktiven Nutzern der Webseite soll ausgeblendet werden. (aktiv in den letzten 30 Tagen)
 - Eine API zum Hinzufügen von IPs
 - Eine API zum aktualisieren von Einträgen (work in progress)
